@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/TPO-PDS.iml" filepath="$PROJECT_DIR$/.idea/TPO-PDS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ejercicioA_mediator/ejercicioA_mediator.iml" filepath="$PROJECT_DIR$/ejercicioA_mediator/ejercicioA_mediator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ejercicioB_memento/ejercicioB_memento.iml" filepath="$PROJECT_DIR$/ejercicioB_memento/ejercicioB_memento.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ejercicioC_observer/ejercicioC_observer.iml" filepath="$PROJECT_DIR$/ejercicioC_observer/ejercicioC_observer.iml" />
+    </modules>
+  </component>
+</project>
